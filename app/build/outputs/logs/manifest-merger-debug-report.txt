@@ -1,0 +1,345 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:1:1-19:12
+INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:1:1-19:12
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\433dfa12b58df812098a76ff3d0a0016\transformed\appcompat-resources-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d274e7ea7fcbbc9ed6f41da0a5408bdf\transformed\appcompat-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932b9e6c32fa054ebc58aca365aa950b\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f691a945aeef550ea157bd8ae98ea341\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ef82a9f76e3db19dffa051e20bc84f3b\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\609a29c035f894b1026233ab31852862\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a8fb045cccbb650980ea76c8cdd8202c\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7e4b3f911134e91371184165c5239f32\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\238a9e6ee8a7be27bb4a5f9b3a3acbe5\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\49c6e071b3c325381e4ee3228da09d9d\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\90241670aace34c373e68b3afecde46b\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1c92012e975f2e828da51f539406684b\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4f134d92be45f7178973447ca6dd337\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ceaabb856e2a9c498189c1dc5fd9e924\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e7b5c0f26c9e0caaf3c2db92ac683b6a\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d0f3ac4a242726a9973a8c43a9c3ac73\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a18e12c99ba980c274d5c1f8b8df20c0\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a20ba6886aaed5175b84f25eaa30082a\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf070b30e4b55c5c4a51dfabf8117115\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7b48e992cb8641250b48930596cac510\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\cd1f21f71ae88896e9e3315d0915103b\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\44ed7e4031396ef95bb7305ae56c2fa8\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f9df2c2c526f858cbc383cd00efe2007\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\4665f241d1795a1dac4ed4ece663edc7\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\38aec1ba98e3d9412588e2a01ad7b850\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5377c66c2f98ee3484f20b28212bb3c6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf38451b94f24d4df9daea066eecbb80\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1a7347fc7f3b0586d2cc5b8012f1569e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5abc18cc25c3bdf18661002a3ca287e8\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ba25a3a1f9b08ccb3664f662693f3876\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\817b0fc8507b656b3f103905abe79075\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ed1f6a96b1f267db2ed91151cf5cf081\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3ef65e46ce5686675ebb5046952b3f6f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e9fbbcdf3cb93207cf8f5f73c5cbbd21\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1e9e2f8c28c5048412d1f420733fb0e6\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7eed5fa86534171ed6a4872e898d75b8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0ab5fc54a8856e013bc69b814a7b3526\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a0fb866203731b835a985e76a5a10ca1\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\06830f1f0fe7cf1ce22b3c14848433bf\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\23c8f514902d4ae7d49d991939532851\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932ce75fb97ee042186e69962fcccf8d\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d27edea7b41c1d9d05f418d56e9ef945\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d6053ee5f31421f499092701b945bc22\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4456e8743aa1285b6ba5d6fc11449fb\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7792168c753772c59e0c81f4dff3a3e6\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f5b67fddc1f0fd7b1c7eebe83a834b35\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\c5d162492a88ede6c60081824e81ddcc\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\db98ea8f8f4a0b507a8bc9b614cfa288\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\18550b47c9fa1e2774b91dd6fec8eb2b\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8c6e0735c966495479bd0969354576b6\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\63eebe5007be15c69c46c1463ab43631\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3b0585100e29b15ebd80acb67c6b44a4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fef46add1d70eb986f4b748c520988e8\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\31c3ca95b3eb5693591c0327bf5de19c\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\08706b834ec7cd24892d3173eda62d06\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f382e3ec0c36e045a166ba80c65ec4df\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8cb741292f0481e584bc343d96012b5c\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:3:5-66
+	android:name
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:3:22-64
+application
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:5:5-18:19
+INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:5:5-18:19
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\63eebe5007be15c69c46c1463ab43631\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\63eebe5007be15c69c46c1463ab43631\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:6:9-38
+	android:theme
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:7:9-50
+activity#com.mramirez.fylmocontrol.MainActivity
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:9:9-16:20
+	android:exported
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:13:17-68
+	android:name
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:14:17-76
+	android:name
+		ADDED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\433dfa12b58df812098a76ff3d0a0016\transformed\appcompat-resources-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\433dfa12b58df812098a76ff3d0a0016\transformed\appcompat-resources-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d274e7ea7fcbbc9ed6f41da0a5408bdf\transformed\appcompat-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.5.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d274e7ea7fcbbc9ed6f41da0a5408bdf\transformed\appcompat-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932b9e6c32fa054ebc58aca365aa950b\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932b9e6c32fa054ebc58aca365aa950b\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f691a945aeef550ea157bd8ae98ea341\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f691a945aeef550ea157bd8ae98ea341\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ef82a9f76e3db19dffa051e20bc84f3b\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ef82a9f76e3db19dffa051e20bc84f3b\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\609a29c035f894b1026233ab31852862\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\609a29c035f894b1026233ab31852862\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a8fb045cccbb650980ea76c8cdd8202c\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a8fb045cccbb650980ea76c8cdd8202c\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7e4b3f911134e91371184165c5239f32\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7e4b3f911134e91371184165c5239f32\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\238a9e6ee8a7be27bb4a5f9b3a3acbe5\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\238a9e6ee8a7be27bb4a5f9b3a3acbe5\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\49c6e071b3c325381e4ee3228da09d9d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\49c6e071b3c325381e4ee3228da09d9d\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\90241670aace34c373e68b3afecde46b\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\90241670aace34c373e68b3afecde46b\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1c92012e975f2e828da51f539406684b\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1c92012e975f2e828da51f539406684b\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4f134d92be45f7178973447ca6dd337\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4f134d92be45f7178973447ca6dd337\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ceaabb856e2a9c498189c1dc5fd9e924\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ceaabb856e2a9c498189c1dc5fd9e924\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e7b5c0f26c9e0caaf3c2db92ac683b6a\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e7b5c0f26c9e0caaf3c2db92ac683b6a\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d0f3ac4a242726a9973a8c43a9c3ac73\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d0f3ac4a242726a9973a8c43a9c3ac73\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a18e12c99ba980c274d5c1f8b8df20c0\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a18e12c99ba980c274d5c1f8b8df20c0\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a20ba6886aaed5175b84f25eaa30082a\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a20ba6886aaed5175b84f25eaa30082a\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf070b30e4b55c5c4a51dfabf8117115\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf070b30e4b55c5c4a51dfabf8117115\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7b48e992cb8641250b48930596cac510\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7b48e992cb8641250b48930596cac510\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\cd1f21f71ae88896e9e3315d0915103b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\cd1f21f71ae88896e9e3315d0915103b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\44ed7e4031396ef95bb7305ae56c2fa8\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\44ed7e4031396ef95bb7305ae56c2fa8\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f9df2c2c526f858cbc383cd00efe2007\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f9df2c2c526f858cbc383cd00efe2007\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\4665f241d1795a1dac4ed4ece663edc7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\4665f241d1795a1dac4ed4ece663edc7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\38aec1ba98e3d9412588e2a01ad7b850\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\38aec1ba98e3d9412588e2a01ad7b850\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5377c66c2f98ee3484f20b28212bb3c6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5377c66c2f98ee3484f20b28212bb3c6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf38451b94f24d4df9daea066eecbb80\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf38451b94f24d4df9daea066eecbb80\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1a7347fc7f3b0586d2cc5b8012f1569e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1a7347fc7f3b0586d2cc5b8012f1569e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5abc18cc25c3bdf18661002a3ca287e8\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5abc18cc25c3bdf18661002a3ca287e8\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ba25a3a1f9b08ccb3664f662693f3876\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ba25a3a1f9b08ccb3664f662693f3876\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\817b0fc8507b656b3f103905abe79075\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\817b0fc8507b656b3f103905abe79075\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ed1f6a96b1f267db2ed91151cf5cf081\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ed1f6a96b1f267db2ed91151cf5cf081\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3ef65e46ce5686675ebb5046952b3f6f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3ef65e46ce5686675ebb5046952b3f6f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e9fbbcdf3cb93207cf8f5f73c5cbbd21\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e9fbbcdf3cb93207cf8f5f73c5cbbd21\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1e9e2f8c28c5048412d1f420733fb0e6\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1e9e2f8c28c5048412d1f420733fb0e6\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7eed5fa86534171ed6a4872e898d75b8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7eed5fa86534171ed6a4872e898d75b8\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0ab5fc54a8856e013bc69b814a7b3526\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0ab5fc54a8856e013bc69b814a7b3526\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a0fb866203731b835a985e76a5a10ca1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a0fb866203731b835a985e76a5a10ca1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\06830f1f0fe7cf1ce22b3c14848433bf\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\06830f1f0fe7cf1ce22b3c14848433bf\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\23c8f514902d4ae7d49d991939532851\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\23c8f514902d4ae7d49d991939532851\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932ce75fb97ee042186e69962fcccf8d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932ce75fb97ee042186e69962fcccf8d\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d27edea7b41c1d9d05f418d56e9ef945\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d27edea7b41c1d9d05f418d56e9ef945\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d6053ee5f31421f499092701b945bc22\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d6053ee5f31421f499092701b945bc22\transformed\lifecycle-viewmodel-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4456e8743aa1285b6ba5d6fc11449fb\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4456e8743aa1285b6ba5d6fc11449fb\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7792168c753772c59e0c81f4dff3a3e6\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7792168c753772c59e0c81f4dff3a3e6\transformed\lifecycle-runtime-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f5b67fddc1f0fd7b1c7eebe83a834b35\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f5b67fddc1f0fd7b1c7eebe83a834b35\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\c5d162492a88ede6c60081824e81ddcc\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\c5d162492a88ede6c60081824e81ddcc\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\db98ea8f8f4a0b507a8bc9b614cfa288\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\db98ea8f8f4a0b507a8bc9b614cfa288\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\18550b47c9fa1e2774b91dd6fec8eb2b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\18550b47c9fa1e2774b91dd6fec8eb2b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8c6e0735c966495479bd0969354576b6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8c6e0735c966495479bd0969354576b6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\63eebe5007be15c69c46c1463ab43631\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\63eebe5007be15c69c46c1463ab43631\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3b0585100e29b15ebd80acb67c6b44a4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3b0585100e29b15ebd80acb67c6b44a4\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fef46add1d70eb986f4b748c520988e8\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fef46add1d70eb986f4b748c520988e8\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\31c3ca95b3eb5693591c0327bf5de19c\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\31c3ca95b3eb5693591c0327bf5de19c\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\08706b834ec7cd24892d3173eda62d06\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\08706b834ec7cd24892d3173eda62d06\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f382e3ec0c36e045a166ba80c65ec4df\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f382e3ec0c36e045a166ba80c65ec4df\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8cb741292f0481e584bc343d96012b5c\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\8cb741292f0481e584bc343d96012b5c\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.mramirez.fylmocontrol.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.mramirez.fylmocontrol.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

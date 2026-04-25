@@ -1,0 +1,56 @@
+com.mramirez.fylmocontrol.app-pngs-0 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\build\generated\res\pngs\debug
+com.mramirez.fylmocontrol.app-resValues-1 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\build\generated\res\resValues\debug
+com.mramirez.fylmocontrol.app-packageDebugResources-2 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.mramirez.fylmocontrol.app-packageDebugResources-3 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.mramirez.fylmocontrol.app-merged_res-4 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\build\intermediates\merged_res\debug
+com.mramirez.fylmocontrol.app-debug-5 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\debug\res
+com.mramirez.fylmocontrol.app-main-6 C:\Users\marza\AndroidStudioProjects\FylmoTV Control\app\src\main\res
+com.mramirez.fylmocontrol.app-recyclerview-1.1.0-7 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\06830f1f0fe7cf1ce22b3c14848433bf\transformed\recyclerview-1.1.0\res
+com.mramirez.fylmocontrol.app-emoji2-1.4.0-8 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\0cab2b98d3ddcb45d1d2518485a7f85a\transformed\emoji2-1.4.0\res
+com.mramirez.fylmocontrol.app-cardview-1.0.0-9 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\18550b47c9fa1e2774b91dd6fec8eb2b\transformed\cardview-1.0.0\res
+com.mramirez.fylmocontrol.app-animation-release-10 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1c92012e975f2e828da51f539406684b\transformed\animation-release\res
+com.mramirez.fylmocontrol.app-transition-1.2.0-11 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\1e9e2f8c28c5048412d1f420733fb0e6\transformed\transition-1.2.0\res
+com.mramirez.fylmocontrol.app-material-icons-core-release-12 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\238a9e6ee8a7be27bb4a5f9b3a3acbe5\transformed\material-icons-core-release\res
+com.mramirez.fylmocontrol.app-material-1.9.0-13 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\2408d589b473924d3b06dab30ab6a493\transformed\material-1.9.0\res
+com.mramirez.fylmocontrol.app-startup-runtime-1.1.1-14 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\28b5148e8c1817f8c54f9241a2c21266\transformed\startup-runtime-1.1.1\res
+com.mramirez.fylmocontrol.app-core-runtime-2.2.0-15 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\31c3ca95b3eb5693591c0327bf5de19c\transformed\core-runtime-2.2.0\res
+com.mramirez.fylmocontrol.app-profileinstaller-1.3.0-16 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\35cb39d099f07e99664fc0a2c2a63df3\transformed\profileinstaller-1.3.0\res
+com.mramirez.fylmocontrol.app-emoji2-views-helper-1.4.0-17 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\38aec1ba98e3d9412588e2a01ad7b850\transformed\emoji2-views-helper-1.4.0\res
+com.mramirez.fylmocontrol.app-coordinatorlayout-1.1.0-18 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\3ef65e46ce5686675ebb5046952b3f6f\transformed\coordinatorlayout-1.1.0\res
+com.mramirez.fylmocontrol.app-appcompat-resources-1.5.0-19 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\433dfa12b58df812098a76ff3d0a0016\transformed\appcompat-resources-1.5.0\res
+com.mramirez.fylmocontrol.app-customview-poolingcontainer-1.0.0-20 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\44ed7e4031396ef95bb7305ae56c2fa8\transformed\customview-poolingcontainer-1.0.0\res
+com.mramirez.fylmocontrol.app-savedstate-1.2.1-21 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\4665f241d1795a1dac4ed4ece663edc7\transformed\savedstate-1.2.1\res
+com.mramirez.fylmocontrol.app-material-release-22 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\49c6e071b3c325381e4ee3228da09d9d\transformed\material-release\res
+com.mramirez.fylmocontrol.app-lifecycle-livedata-2.6.1-23 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\5abc18cc25c3bdf18661002a3ca287e8\transformed\lifecycle-livedata-2.6.1\res
+com.mramirez.fylmocontrol.app-activity-ktx-1.8.2-24 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\609a29c035f894b1026233ab31852862\transformed\activity-ktx-1.8.2\res
+com.mramirez.fylmocontrol.app-lifecycle-process-2.6.1-25 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\6ba190c567c74bb23def5b9deac48edd\transformed\lifecycle-process-2.6.1\res
+com.mramirez.fylmocontrol.app-lifecycle-runtime-ktx-2.6.1-26 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7792168c753772c59e0c81f4dff3a3e6\transformed\lifecycle-runtime-ktx-2.6.1\res
+com.mramirez.fylmocontrol.app-ui-tooling-preview-release-27 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7b48e992cb8641250b48930596cac510\transformed\ui-tooling-preview-release\res
+com.mramirez.fylmocontrol.app-material-ripple-release-28 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\7e4b3f911134e91371184165c5239f32\transformed\material-ripple-release\res
+com.mramirez.fylmocontrol.app-lifecycle-viewmodel-savedstate-2.6.1-29 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\817b0fc8507b656b3f103905abe79075\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.mramirez.fylmocontrol.app-animation-core-release-30 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\90241670aace34c373e68b3afecde46b\transformed\animation-core-release\res
+com.mramirez.fylmocontrol.app-viewpager2-1.0.0-31 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\932b9e6c32fa054ebc58aca365aa950b\transformed\viewpager2-1.0.0\res
+com.mramirez.fylmocontrol.app-ui-text-release-32 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a18e12c99ba980c274d5c1f8b8df20c0\transformed\ui-text-release\res
+com.mramirez.fylmocontrol.app-ui-graphics-release-33 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a20ba6886aaed5175b84f25eaa30082a\transformed\ui-graphics-release\res
+com.mramirez.fylmocontrol.app-activity-compose-1.8.2-34 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\a8fb045cccbb650980ea76c8cdd8202c\transformed\activity-compose-1.8.2\res
+com.mramirez.fylmocontrol.app-lifecycle-viewmodel-2.6.1-35 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4456e8743aa1285b6ba5d6fc11449fb\transformed\lifecycle-viewmodel-2.6.1\res
+com.mramirez.fylmocontrol.app-foundation-layout-release-36 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\b4f134d92be45f7178973447ca6dd337\transformed\foundation-layout-release\res
+com.mramirez.fylmocontrol.app-lifecycle-livedata-core-2.6.1-37 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ba25a3a1f9b08ccb3664f662693f3876\transformed\lifecycle-livedata-core-2.6.1\res
+com.mramirez.fylmocontrol.app-ui-geometry-release-38 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\bf070b30e4b55c5c4a51dfabf8117115\transformed\ui-geometry-release\res
+com.mramirez.fylmocontrol.app-runtime-release-39 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\c5d162492a88ede6c60081824e81ddcc\transformed\runtime-release\res
+com.mramirez.fylmocontrol.app-ui-release-40 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\cd1f21f71ae88896e9e3315d0915103b\transformed\ui-release\res
+com.mramirez.fylmocontrol.app-foundation-release-41 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ceaabb856e2a9c498189c1dc5fd9e924\transformed\foundation-release\res
+com.mramirez.fylmocontrol.app-ui-unit-release-42 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d0f3ac4a242726a9973a8c43a9c3ac73\transformed\ui-unit-release\res
+com.mramirez.fylmocontrol.app-appcompat-1.5.0-43 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d274e7ea7fcbbc9ed6f41da0a5408bdf\transformed\appcompat-1.5.0\res
+com.mramirez.fylmocontrol.app-lifecycle-runtime-2.6.1-44 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d27edea7b41c1d9d05f418d56e9ef945\transformed\lifecycle-runtime-2.6.1\res
+com.mramirez.fylmocontrol.app-core-1.12.0-45 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d39510c49a20d608acf6fbb1dfe1b9ce\transformed\core-1.12.0\res
+com.mramirez.fylmocontrol.app-lifecycle-viewmodel-ktx-2.6.1-46 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\d6053ee5f31421f499092701b945bc22\transformed\lifecycle-viewmodel-ktx-2.6.1\res
+com.mramirez.fylmocontrol.app-annotation-experimental-1.3.0-47 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\db98ea8f8f4a0b507a8bc9b614cfa288\transformed\annotation-experimental-1.3.0\res
+com.mramirez.fylmocontrol.app-ui-util-release-48 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e7b5c0f26c9e0caaf3c2db92ac683b6a\transformed\ui-util-release\res
+com.mramirez.fylmocontrol.app-drawerlayout-1.1.1-49 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\e9fbbcdf3cb93207cf8f5f73c5cbbd21\transformed\drawerlayout-1.1.1\res
+com.mramirez.fylmocontrol.app-core-ktx-1.12.0-50 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ed1f6a96b1f267db2ed91151cf5cf081\transformed\core-ktx-1.12.0\res
+com.mramirez.fylmocontrol.app-activity-1.8.2-51 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\ef82a9f76e3db19dffa051e20bc84f3b\transformed\activity-1.8.2\res
+com.mramirez.fylmocontrol.app-runtime-saveable-release-52 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f5b67fddc1f0fd7b1c7eebe83a834b35\transformed\runtime-saveable-release\res
+com.mramirez.fylmocontrol.app-fragment-1.3.6-53 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f691a945aeef550ea157bd8ae98ea341\transformed\fragment-1.3.6\res
+com.mramirez.fylmocontrol.app-savedstate-ktx-1.2.1-54 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\f9df2c2c526f858cbc383cd00efe2007\transformed\savedstate-ktx-1.2.1\res
+com.mramirez.fylmocontrol.app-constraintlayout-2.0.1-55 C:\Users\marza\AndroidStudioProjects\Vynex\caches\transforms-3\fdb0fcaf2d1c201472d5b3e08572907d\transformed\constraintlayout-2.0.1\res
